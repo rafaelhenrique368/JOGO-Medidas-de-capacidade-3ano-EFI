@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - obstaculo
+  - pergunta
+  - moedas
+  - chegada
+  - fim
+  - "ch\xE3o"
+  - Button
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - particula
+  - Water
+  - UI
+  - video
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: particula
+    uniqueID: 3471880171
+    locked: 0
